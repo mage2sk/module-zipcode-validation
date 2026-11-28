@@ -6,6 +6,8 @@ Ranges are managed in a dedicated admin grid and form and can be exported as JSO
 
 Product page: [kishansavaliya.com/magento-2-zipcode-validation.html](https://kishansavaliya.com/magento-2-zipcode-validation.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - AJAX validation of the postcode field on the checkout address forms via a mixin on `Magento_Ui/js/form/element/post-code`, debounced by 800 ms after the last change.
@@ -189,7 +191,7 @@ The module has no uninstall script. The `panth_zipcode_range` table and its rows
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-zipcode-validation.html](https://kishansavaliya.com/magento-2-zipcode-validation.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-zipcode-validation/issues)
 
