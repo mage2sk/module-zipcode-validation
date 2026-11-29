@@ -191,7 +191,7 @@ The module has no uninstall script. The `panth_zipcode_range` table and its rows
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-zipcode-validation.html](https://kishansavaliya.com/magento-2-zipcode-validation.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-zipcode-validation/issues)
 
