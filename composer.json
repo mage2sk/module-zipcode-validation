@@ -2,7 +2,7 @@
     "name": "mage2kishan/module-zipcode-validation",
     "description": "Panth ZipcodeValidation \u2014 validates ZIP/PIN codes at checkout against configurable country-specific ranges. Ships with pre-loaded ranges for India, US, UK, Canada, Australia, and Europe. Includes an admin grid for managing ranges, JSON import and export, and AJAX validation on the storefront.",
     "type": "magento2-module",
-    "version": "1.1.5",
+    "version": "1.1.6",
     "license": "MIT",
     "keywords": [
         "magento2",
@@ -28,7 +28,7 @@
         }
     ],
     "require": {
-        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
         "magento/framework": "^103.0",
         "magento/module-backend": "^102.0",
         "magento/module-config": "^101.2",
